@@ -255,6 +255,81 @@ const AREAS = {
   'green-park': 'Green Park', 'greater-kailash': 'Greater Kailash', 'defence-colony': 'Defence Colony',
   'vasant-kunj': 'Vasant Kunj', 'gurgaon': 'Gurgaon', 'noida': 'Noida',
 };
+// The sitewide Organization node's areaServed stays the original, curated
+// list — a 66-entry areaServed on every single page (not just location
+// pages) would bloat the org-level schema for no real benefit. The
+// hyperlocal expansion below is for location-page service/area PARSING
+// only (Service nodes on those specific pages), not the Organization node.
+const ORG_AREA_NAMES = Object.values(AREAS);
+Object.assign(AREAS, {
+  // Hyperlocal expansion — see hyperlocal-localities.js for the source list.
+  'vasant-vihar': 'Vasant Vihar',
+  'munirka': 'Munirka',
+  'rk-puram': 'R.K. Puram',
+  'safdarjung-enclave': 'Safdarjung Enclave',
+  'chanakyapuri': 'Chanakyapuri',
+  'moti-bagh': 'Moti Bagh',
+  'sainik-farms': 'Sainik Farms',
+  'chattarpur': 'Chattarpur',
+  'mehrauli': 'Mehrauli',
+  'kalkaji': 'Kalkaji',
+  'nehru-place': 'Nehru Place',
+  'cr-park': 'Chittaranjan Park',
+  'alaknanda': 'Alaknanda',
+  'lajpat-nagar': 'Lajpat Nagar',
+  'east-of-kailash': 'East of Kailash',
+  'jangpura': 'Jangpura',
+  'panchsheel-park': 'Panchsheel Park',
+  'sheikh-sarai': 'Sheikh Sarai',
+  'janakpuri': 'Janakpuri',
+  'rajouri-garden': 'Rajouri Garden',
+  'punjabi-bagh': 'Punjabi Bagh',
+  'paschim-vihar': 'Paschim Vihar',
+  'vikaspuri': 'Vikaspuri',
+  'uttam-nagar': 'Uttam Nagar',
+  'dwarka': 'Dwarka',
+  'tilak-nagar': 'Tilak Nagar',
+  'pitampura': 'Pitampura',
+  'rohini': 'Rohini',
+  'model-town': 'Model Town',
+  'civil-lines': 'Civil Lines',
+  'ashok-vihar': 'Ashok Vihar',
+  'shalimar-bagh': 'Shalimar Bagh',
+  'karol-bagh': 'Karol Bagh',
+  'patel-nagar': 'Patel Nagar',
+  'connaught-place': 'Connaught Place',
+  'mayur-vihar': 'Mayur Vihar',
+  'preet-vihar': 'Preet Vihar',
+  'laxmi-nagar': 'Laxmi Nagar',
+  'patparganj': 'Patparganj',
+  'shahdara': 'Shahdara',
+  'dlf-phase-1': 'DLF Phase 1',
+  'dlf-phase-2': 'DLF Phase 2',
+  'dlf-phase-3': 'DLF Phase 3',
+  'sushant-lok': 'Sushant Lok',
+  'sector-56-gurugram': 'Sector 56, Gurugram',
+  'south-city-gurugram': 'South City, Gurugram',
+  'sohna-road': 'Sohna Road',
+  'golf-course-road': 'Golf Course Road',
+  'palam-vihar': 'Palam Vihar',
+  'noida-sector-18': 'Noida Sector 18',
+  'noida-sector-62': 'Noida Sector 62',
+  'noida-sector-50': 'Noida Sector 50',
+  'greater-noida': 'Greater Noida',
+  'indirapuram': 'Indirapuram',
+  'vaishali-ghaziabad': 'Vaishali, Ghaziabad',
+  'faridabad-sector-15': 'Faridabad Sector 15',
+});
+const AREA_STATE = {
+  'gurgaon': 'Haryana', 'noida': 'Uttar Pradesh',
+  'dlf-phase-1': 'Haryana', 'dlf-phase-2': 'Haryana', 'dlf-phase-3': 'Haryana',
+  'sushant-lok': 'Haryana', 'sector-56-gurugram': 'Haryana', 'south-city-gurugram': 'Haryana',
+  'sohna-road': 'Haryana', 'golf-course-road': 'Haryana', 'palam-vihar': 'Haryana',
+  'noida-sector-18': 'Uttar Pradesh', 'noida-sector-62': 'Uttar Pradesh',
+  'noida-sector-50': 'Uttar Pradesh', 'greater-noida': 'Uttar Pradesh',
+  'indirapuram': 'Uttar Pradesh', 'vaishali-ghaziabad': 'Uttar Pradesh',
+  'faridabad-sector-15': 'Haryana',
+};
 const SERVICE_NAMES = {
   'child-psychologist': 'Child Psychology', 'child-counselling': 'Child Counselling',
   'teen-counselling': 'Teen Counselling', 'adult-counselling': 'Adult Counselling',
@@ -273,13 +348,16 @@ const SERVICE_NAMES = {
   'pediatric-neurologist': 'Pediatric Neurology',
   'developmental-pediatrician': 'Developmental Paediatrics',
   'child-development-centre': 'Child Development Centre',
+  'child-psychiatrist': 'Child Psychiatry',
 };
 
 /**
  * Gurgaon is in Haryana and Noida is in Uttar Pradesh, so the old blanket
  * "<area>, Delhi NCR, India" was wrong for both, and redundant for Delhi itself.
  */
-function areaServedName(area) {
+function areaServedName(area, aSlug) {
+  const state = aSlug && AREA_STATE[aSlug];
+  if (state) return `${area}, ${state}, India`;
   if (area === 'Gurgaon' || area === 'Gurugram') return 'Gurgaon, Haryana, India';
   if (area === 'Noida') return 'Noida, Uttar Pradesh, India';
   if (area === 'Delhi') return 'Delhi, India';
@@ -293,7 +371,7 @@ function parseLocation(rel) {
     const suf = `-in-${aSlug}`;
     if (slug.endsWith(suf)) {
       const svc = slug.slice(0, -suf.length);
-      if (SERVICE_NAMES[svc]) return { service: SERVICE_NAMES[svc], area: aName };
+      if (SERVICE_NAMES[svc]) return { service: SERVICE_NAMES[svc], area: aName, areaSlug: aSlug };
     }
   }
   return null;
@@ -318,7 +396,7 @@ function organizationNode() {
     currenciesAccepted: 'INR',
     areaServed: [
       { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
-      ...Object.values(AREAS).map(a => ({ '@type': 'Place', name: a })),
+      ...ORG_AREA_NAMES.map(a => ({ '@type': 'Place', name: a })),
     ],
     medicalSpecialty: ['Psychiatric', 'Pediatric'],
     availableService: SERVICES.map(s => ({ '@type': 'MedicalTherapy', name: s })),
@@ -427,7 +505,7 @@ function buildGraph(rel, html) {
       name: `${loc.service} in ${loc.area}`,
       serviceType: loc.service,
       provider: { '@id': ORG_ID },
-      areaServed: { '@type': 'Place', name: areaServedName(loc.area) },
+      areaServed: { '@type': 'Place', name: areaServedName(loc.area, loc.areaSlug) },
       availableChannel: {
         '@type': 'ServiceChannel',
         serviceUrl: url,

@@ -1,0 +1,156 @@
+/**
+ * Generic, real, already-established content for each existing service type
+ * that already has location pages for the 10 original localities. Reused
+ * across every new hyperlocal page for that service: the service itself
+ * does not change by neighbourhood, only the geography does (handled in
+ * generate-hyperlocal-pages.js via hyperlocal-localities.js).
+ */
+module.exports = [
+  {
+    slug: 'aba-therapy', parentUrl: '/aba-therapy', parentLabel: 'ABA Therapy', h1: 'ABA Therapy', metaNoun: 'ABA (Applied Behaviour Analysis) therapy for autism',
+    intro: 'ABA therapy breaks skills down into small, teachable steps and builds them up through consistent practice and positive reinforcement, most often for autistic children working on communication, daily living skills or behaviour.',
+    involves: ['A behavioural assessment first, to work out which skills to prioritise and how your child learns best.', 'One-to-one sessions building specific skills step by step, with progress tracked and reviewed regularly.', 'Parent training, so the same strategies are used consistently at home, not only in session.'],
+    keyPoints: ['A behavioural assessment before any programme starts', 'One-to-one sessions with a clear, trackable goal', 'Parent training built into the programme, not an afterthought'],
+    faqExtra: [{ q: 'Is ABA only for autism?', a: 'Most of our ABA work is with autistic children, though the same step-by-step approach can help with specific behaviour goals in other developmental profiles too.' }],
+  },
+  {
+    slug: 'adhd-assessment', parentUrl: '/adhd/adhd', parentLabel: 'ADHD', h1: 'ADHD Assessment & Treatment', metaNoun: 'ADHD assessment and treatment for children and teens',
+    intro: 'An ADHD assessment combines standardised tools such as Conners-3 with structured observation and school and parent input, to reach a clear answer on attention, impulsivity and hyperactivity rather than a guess from a single conversation.',
+    involves: ['A detailed history from parents and, where relevant, school reports and teacher questionnaires.', 'Standardised testing appropriate to age, looking at attention, impulsivity and executive function.', 'A feedback session that explains the result in plain language and sets out what helps next.'],
+    keyPoints: ['Standardised tools, not a single conversation', 'A written report schools can act on', 'Medication discussed honestly, including when it is not needed'],
+    faqExtra: [{ q: 'Can ADHD be confused with something else?', a: 'Yes. Anxiety, hearing issues, sleep problems and learning difficulties can all look like inattention, which is exactly why a proper assessment looks at the whole picture, not just behaviour in one setting.' }],
+  },
+  {
+    slug: 'adult-counselling', parentUrl: '/adult-mental-health/adult-counselling', parentLabel: 'Adult Counselling', h1: 'Adult Counselling', metaNoun: 'adult counselling for stress, anxiety and depression',
+    intro: 'Adult counselling at eMbrace is confidential, one-to-one work with a clinical psychologist on stress, anxiety, depression, burnout or a specific life transition, paced to what you actually need rather than a fixed programme.',
+    involves: ['An initial session to understand what has brought you in and what you want to be different.', 'Regular sessions using approaches suited to what you are working on, reviewed as you go.', 'Honest conversation about whether a psychiatric opinion is also worth having, where relevant.'],
+    keyPoints: ['Confidential, one-to-one sessions with a clinical psychologist', 'Paced to what you need, not a fixed programme', 'Coordinated psychiatric referral via Sukoon if medication becomes relevant'],
+    faqExtra: [{ q: 'How many sessions will I need?', a: 'There is no fixed number. Your psychologist will give you an honest sense of this after the first couple of sessions, once they understand what you are working on.' }],
+  },
+  {
+    slug: 'autism-assessment', parentUrl: '/autism/autism', parentLabel: 'Autism', h1: 'Autism Assessment', metaNoun: 'autism assessment using ADOS-2',
+    intro: 'An autism assessment combines ADOS-2, a gold-standard observational tool, with developmental history and, where relevant, cognitive testing, to reach a clear diagnostic answer rather than an impression from one visit.',
+    involves: ['A detailed developmental history from parents, from infancy to the present.', 'ADOS-2 observation, a structured, play-based assessment appropriate to your child’s age.', 'A feedback session explaining the result and, where a diagnosis is confirmed, what support follows.'],
+    keyPoints: ['ADOS-2, the standardised tool used worldwide for this', 'A written report schools and other providers can act on', 'A plan for next steps, not just a diagnosis and a goodbye'],
+    faqExtra: [{ q: 'At what age can autism be identified?', a: 'Often from around 18 to 24 months, though assessment at any age is useful. Earlier identification generally means earlier access to support that makes a real difference.' }],
+  },
+  {
+    slug: 'autism-therapy', parentUrl: '/autism/autism', parentLabel: 'Autism', h1: 'Autism Therapy', metaNoun: 'therapy and intervention for autistic children',
+    intro: 'Therapy after an autism diagnosis is built around your specific child, usually combining behavioural, speech and occupational approaches depending on what the assessment identified as the priorities.',
+    involves: ['A therapy plan built from the assessment, not a generic autism programme.', 'Sessions in the areas that matter most: communication, social skills, sensory needs or behaviour.', 'Regular review and adjustment as your child’s needs change.'],
+    keyPoints: ['A plan built from your child’s own assessment', 'Speech, OT and behavioural therapy coordinated under one team', 'Regular review, not a fixed course that never changes'],
+    faqExtra: [{ q: 'Do you need a diagnosis before starting therapy?', a: 'It helps, since it shapes the plan, but it is not always a strict requirement. Speak to us on a free intake call about where your child currently stands.' }],
+  },
+  {
+    slug: 'child-counselling', parentUrl: '/child-psychology/child-psychologist', parentLabel: 'Child Psychologist', h1: 'Child Counselling', metaNoun: 'child counselling for anxiety, behaviour and emotional difficulties',
+    intro: 'Child counselling uses play, conversation and age-appropriate activities to help a child work through anxiety, low mood, behaviour difficulties or a hard life event, with the parent involved throughout.',
+    involves: ['An initial conversation with parents to understand the concern and the child’s history.', 'Sessions with the child using play, talk or expressive activities suited to their age.', 'Regular check-ins with parents so the approach at home matches what happens in session.'],
+    keyPoints: ['Age-appropriate methods: play, talk or expressive therapy', 'Parents involved throughout, not left outside the room', 'Honest guidance on whether school or medical input is also needed'],
+    faqExtra: [{ q: 'Will I know what happens in sessions?', a: 'Yes, in an age-appropriate way. We keep a child’s confidence while making sure parents understand the broad themes and how to support progress at home.' }],
+  },
+  {
+    slug: 'child-psychiatrist', parentUrl: '/child-psychiatrist', parentLabel: 'Child Psychiatry', h1: 'Child Psychiatrist', metaNoun: 'child and adolescent psychiatry coordination',
+    intro: 'A child and adolescent psychiatrist is a doctor who can diagnose and, where appropriate, prescribe and manage medication for conditions like ADHD, anxiety, depression and OCD. eMbrace is a psychology and therapy practice: we coordinate psychiatric assessment, consultation and medication management with our partner Sukoon across Delhi NCR.',
+    involves: ['Psychological assessment and therapy delivered by our own clinical and child psychologists.', 'A coordinated referral to Sukoon where a psychiatric and medication opinion is relevant.', 'Shared notes between the two sides of care, with your consent, so nothing has to be repeated.'],
+    keyPoints: ['We coordinate with Sukoon; we do not prescribe or manage medication ourselves', 'Medication is one option among several, never assumed to be first', 'One team tracking the whole plan, not two unconnected files'],
+    faqExtra: [{ q: 'Do you have a psychiatrist on your team?', a: 'No. We are a psychology and therapy practice. For psychiatric assessment, consultation and medication management we work with Sukoon across Delhi NCR, so you are not left to find one yourself.' }],
+  },
+  {
+    slug: 'child-psychologist', parentUrl: '/child-psychology/child-psychologist', parentLabel: 'Child Psychologist', h1: 'Child Psychologist', metaNoun: 'child psychologist for assessment and therapy',
+    intro: 'Our child psychologists assess and support children across attention, learning, behaviour, anxiety and development, combining standardised testing with a genuine, ongoing relationship with your child.',
+    involves: ['An initial consultation to understand the concern and what assessment, if any, is needed.', 'Standardised assessment where appropriate, or therapy sessions where the concern is primarily emotional or behavioural.', 'Regular feedback to parents and coordination with school where it helps.'],
+    keyPoints: ['RCI-certified clinical and child psychologists', 'Assessment and therapy under the same team', 'Clear, written guidance you can act on, not just a conversation'],
+    faqExtra: [{ q: 'How do I know if my child needs an assessment or just counselling?', a: 'A free 15-minute intake call is built for exactly this. Describe what you are seeing, and a clinician will point you toward the right starting step.' }],
+  },
+  {
+    slug: 'child-development-centre', parentUrl: '/child-development-centre', parentLabel: 'Child Development Centre', h1: 'Child Development Centre', metaNoun: 'medical and developmental assessment for children',
+    intro: 'Our Child Development Centre brings psychological assessment, developmental paediatrics, speech and language therapy, occupational therapy and physiotherapy into one coordinated team, so a family gets one plan instead of separate opinions from separate providers.',
+    involves: ['An initial consultation to work out which assessments are actually needed.', 'Assessment across whichever domains are relevant: developmental, psychological, speech, motor.', 'One written plan drawing all of that together, reviewed as your child grows.'],
+    keyPoints: ['One coordinated team instead of several unconnected providers', 'Assessment scoped to what is actually needed, not a blanket package', 'A written plan the whole team works from'],
+    faqExtra: [{ q: 'Where do we start if we are not sure what the issue is?', a: 'Start with a free 15-minute intake call. A clinician will ask enough questions to point you toward the right first assessment rather than guessing.' }],
+  },
+  {
+    slug: 'developmental-delay-treatment', parentUrl: '/developmental-delay-treatment', parentLabel: 'Developmental Delay Treatment', h1: 'Developmental Delay Treatment', metaNoun: 'assessment and treatment for developmental delay',
+    intro: 'Developmental delay covers a child being behind expected milestones in one or more areas, speech, motor skills, social skills or thinking, and treatment starts with working out exactly which areas and why.',
+    involves: ['A developmental assessment across the areas of concern.', 'Identifying whether a specific condition explains the delay, or whether it is a broader pattern.', 'Therapy targeted at the specific delayed areas, not a generic catch-all programme.'],
+    keyPoints: ['Assessment across every area that might be affected', 'A specific therapy plan, not a generic programme', 'Early intervention where it is genuinely time-sensitive'],
+    faqExtra: [{ q: 'Will my child catch up on their own?', a: 'Some children do, but waiting to find out is not a neutral choice when a delay is significant. An assessment tells you whether watching and waiting is actually appropriate here.' }],
+  },
+  {
+    slug: 'developmental-pediatrician', parentUrl: '/developmental-pediatrician', parentLabel: 'Developmental Pediatrician', h1: 'Developmental Pediatrician', metaNoun: 'developmental paediatric assessment for autism, ADHD and delay',
+    intro: 'A developmental paediatrician looks at the medical side of a developmental or behavioural concern, ruling out physical contributors such as hearing, vision or sleep issues, alongside the psychological assessment our team carries out.',
+    involves: ['A medical history and examination alongside the developmental picture.', 'Checking for physical contributors: hearing, vision, sleep, nutrition, thyroid.', 'One coordinated opinion combining the medical and psychological findings.'],
+    keyPoints: ['Medical and psychological assessment under one team', 'Physical contributors checked, not assumed away', 'One plan, not two reports to reconcile yourself'],
+    faqExtra: [{ q: 'Is this the same as seeing a psychologist?', a: 'No, it is complementary. A developmental paediatrician looks at the medical picture; our psychologists carry out the standardised psychological testing. The strongest assessments usually combine both.' }],
+  },
+  {
+    slug: 'down-syndrome-treatment', parentUrl: '/down-syndrome-treatment', parentLabel: 'Down Syndrome Treatment & Therapy', h1: 'Down Syndrome Treatment & Therapy', metaNoun: 'therapy and support for children with Down syndrome',
+    intro: 'Children with Down syndrome benefit from early, consistent therapy across speech, motor skills and learning, and our team coordinates that across disciplines rather than sending a family between separate providers.',
+    involves: ['An assessment across speech, motor skills, cognition and daily living skills.', 'Therapy built around your child’s specific profile, not a one-size approach.', 'Ongoing coordination with school and other providers as your child grows.'],
+    keyPoints: ['Speech, OT and physiotherapy coordinated under one team', 'A plan built around your child’s specific profile', 'Support that continues as needs change with age'],
+    faqExtra: [{ q: 'What age should therapy start?', a: 'As early as possible. Early intervention makes a genuine difference, and our team can advise on priorities from infancy through school age.' }],
+  },
+  {
+    slug: 'intellectual-disability-treatment', parentUrl: '/intellectual-disability-treatment', parentLabel: 'Intellectual Disability Treatment', h1: 'Intellectual Disability Treatment', metaNoun: 'assessment and support for intellectual disability',
+    intro: 'Intellectual disability assessment looks at cognitive functioning and adaptive skills together, using standardised tools such as WISC-V, to understand not just an IQ score but what a child can genuinely do day to day.',
+    involves: ['Standardised cognitive testing appropriate to age.', 'Assessment of adaptive skills: daily living, communication and social functioning.', 'A support plan covering school, therapy and home, not just a diagnostic label.'],
+    keyPoints: ['Cognitive and adaptive skills assessed together', 'A plan for school, therapy and home, not just a label', 'Disability certification support where it is needed'],
+    faqExtra: [{ q: 'Does a diagnosis affect school placement?', a: 'It can inform the right placement and accommodations, and our team can help you understand what your specific report means for school decisions.' }],
+  },
+  {
+    slug: 'learning-disability-assessment', parentUrl: '/learning-disabilities/specific-learning-disability', parentLabel: 'Learning Disability Assessment', h1: 'Learning Disability Assessment', metaNoun: 'psychoeducational assessment for dyslexia, dysgraphia and dyscalculia',
+    intro: 'A learning disability assessment, often called a psychoeducational assessment, tests reading, writing, maths and the cognitive skills underneath them, to identify dyslexia, dysgraphia, dyscalculia or a broader specific learning disability.',
+    involves: ['Cognitive testing (often WISC-V) alongside academic testing in reading, writing and maths.', 'Identifying the specific pattern: dyslexia, dysgraphia, dyscalculia, or a combination.', 'A report written to support school accommodations, not just to confirm a label.'],
+    keyPoints: ['Testing that covers cognition and academics together', 'A report most schools act on for accommodations', 'Clear guidance on what helps at home as well as at school'],
+    faqExtra: [{ q: 'Does a learning disability mean low intelligence?', a: 'No. Most children with a specific learning disability have average or above-average intelligence; the difficulty is specific to certain academic skills, not general ability.' }],
+  },
+  {
+    slug: 'occupational-therapy', parentUrl: '/occupational-therapy/occupational-therapy', parentLabel: 'Occupational Therapy', h1: 'Occupational Therapy', metaNoun: 'occupational therapy for sensory and motor skill difficulties',
+    intro: 'Occupational therapy addresses fine motor skills, sensory processing and the everyday skills a child needs for school and home life, from handwriting to getting dressed, through structured, play-based sessions.',
+    involves: ['An assessment of fine motor, gross motor and sensory processing skills.', 'Structured, play-based sessions targeting the specific skills identified.', 'Practical strategies for school and home, not only in-session progress.'],
+    keyPoints: ['Assessment across motor skills and sensory processing', 'Practical strategies for school and home', 'Progress tracked against specific, agreed goals'],
+    faqExtra: [{ q: 'Is OT only for younger children?', a: 'No. We see children and teens, and sensory or motor difficulties are worth assessing at any age they are affecting daily function.' }],
+  },
+  {
+    slug: 'oral-motor-therapy', parentUrl: '/oral-motor-therapy', parentLabel: 'Oral Motor Delay Treatment', h1: 'Oral Motor & Feeding Therapy', metaNoun: 'oral motor and feeding therapy for infants and children',
+    intro: 'Oral motor and feeding therapy works on the muscles and coordination used for feeding, chewing and speech sound production, for children who have feeding difficulties or oral motor delays.',
+    involves: ['An assessment of oral motor strength, coordination and feeding patterns.', 'Therapy exercises and strategies suited to your child’s specific difficulty.', 'Close coordination with speech therapy, since the two overlap heavily.'],
+    keyPoints: ['Assessment of feeding and oral motor patterns together', 'Coordinated with speech therapy where the two overlap', 'Practical strategies parents can use at mealtimes'],
+    faqExtra: [{ q: 'Is this the same as speech therapy?', a: 'They overlap closely. Oral motor work often happens alongside speech therapy, since the same muscles are involved in both feeding and sound production.' }],
+  },
+  {
+    slug: 'pediatric-neurologist', parentUrl: '/pediatric-neurologist', parentLabel: 'Pediatric Neurologist', h1: 'Pediatric Neurologist', metaNoun: 'neurodevelopmental assessment alongside paediatric neurology',
+    intro: 'A paediatric neurologist is a doctor who diagnoses and treats seizures, developmental regression, unusual movements and similar medical concerns. eMbrace is a psychology and therapy practice: we provide the neurodevelopmental and psychological assessment that runs alongside neurological care.',
+    involves: ['Developmental and cognitive assessment where a neurological condition has been diagnosed.', 'Therapy, speech, occupational and physiotherapy support for related conditions.', 'A written developmental baseline a neurologist can read alongside their own findings.'],
+    keyPoints: ['We do not order scans, interpret EEGs, prescribe or manage medication', 'We provide the developmental assessment and therapy alongside your neurologist', 'With consent, we write to the doctor treating your child'],
+    faqExtra: [{ q: 'Do you have a paediatric neurologist on staff?', a: 'No. A paediatric neurologist is a doctor and we are a psychology and therapy practice. We provide neurodevelopmental assessment and therapy alongside whichever neurologist is treating your child.' }],
+  },
+  {
+    slug: 'physiotherapy', parentUrl: '/physiotherapy', parentLabel: 'Physiotherapy Clinic', h1: 'Physiotherapy', metaNoun: 'paediatric physiotherapy for gross motor and movement difficulties',
+    intro: 'Paediatric physiotherapy works on gross motor skills, balance, strength and coordination for children with developmental delay, cerebral palsy or other movement difficulties, through structured, age-appropriate exercise and play.',
+    involves: ['An assessment of gross motor skills, tone, balance and movement patterns.', 'Structured sessions building strength, coordination and mobility.', 'A home exercise programme so progress continues between sessions.'],
+    keyPoints: ['Assessment of tone, strength, balance and movement together', 'Sessions built around age-appropriate exercise and play', 'A home programme, not progress that stops at the clinic door'],
+    faqExtra: [{ q: 'At what age can physiotherapy start?', a: 'From infancy, where a medical or developmental concern warrants it. Earlier movement-skill support generally means a shorter road to independent mobility.' }],
+  },
+  {
+    slug: 'special-education', parentUrl: '/schools-hub/schools', parentLabel: 'Special Education', h1: 'Special Education', metaNoun: 'special education support for learning and developmental needs',
+    intro: 'Special education support helps a child learn in a way suited to how they actually process information, whether that means a specific learning disability, ADHD, autism or a broader developmental need, usually alongside mainstream schooling.',
+    involves: ['An educational assessment identifying exactly where a child needs support.', 'An individualised learning plan built around that assessment.', 'Coordination with the child’s school on accommodations and classroom strategies.'],
+    keyPoints: ['An individualised plan, not a generic remedial programme', 'Direct coordination with your child’s school', 'Built from assessment, not guesswork about what will help'],
+    faqExtra: [{ q: 'Does special education replace mainstream school?', a: 'Usually not. Most of the children we support stay in mainstream school with accommodations and additional support, rather than moving to a separate setting.' }],
+  },
+  {
+    slug: 'speech-therapy', parentUrl: '/speech-therapy/speech-therapy', parentLabel: 'Speech Therapy', h1: 'Speech Therapy', metaNoun: 'speech and language therapy for children',
+    intro: 'Speech and language therapy covers everything from late talking and unclear speech sounds to stuttering and social communication difficulties, starting with an assessment of exactly where the difficulty sits.',
+    involves: ['A speech and language assessment covering sounds, vocabulary, grammar and communication.', 'Therapy targeted at the specific difficulty identified, not a generic programme.', 'Practical strategies for home, since consistent practice outside sessions matters.'],
+    keyPoints: ['Assessment before therapy, not therapy by assumption', 'A hearing check first, since hearing issues can look identical to delay', 'Practical home strategies alongside in-session work'],
+    faqExtra: [{ q: 'My child is bilingual. Could that be the cause?', a: 'No. Growing up with more than one language does not cause a speech or language delay. A genuine delay shows up across every language a child is learning, not just one.' }],
+  },
+  {
+    slug: 'teen-counselling', parentUrl: '/teen-mental-health/teen-counselling', parentLabel: 'Teen Counselling', h1: 'Teen Counselling', metaNoun: 'teen counselling for anxiety, mood and exam stress',
+    intro: 'Teen counselling gives adolescents a confidential space to work through anxiety, low mood, exam stress or a difficult life event, with a psychologist who works specifically with this age group.',
+    involves: ['An initial session to understand what is actually going on, in the teen’s own words.', 'Regular sessions using approaches suited to adolescents, not a child or adult programme.', 'Appropriate, age-respectful involvement of parents where it genuinely helps.'],
+    keyPoints: ['Confidential space appropriate to a teenager, not a child programme', 'Approaches suited specifically to adolescence', 'Honest guidance on whether school or medical input is also needed'],
+    faqExtra: [{ q: 'Will what my teen says be kept private from us?', a: 'Confidentiality is respected as far as safety allows, which is standard practice and important for a teenager to actually open up. Safety concerns are always handled directly with you.' }],
+  },
+];

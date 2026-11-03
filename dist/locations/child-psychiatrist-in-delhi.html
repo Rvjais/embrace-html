@@ -425,6 +425,28 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://embracelives.com/locations/child-psychiatrist-in-delhi#service",
+      "name": "Child Psychiatry in Delhi",
+      "serviceType": "Child Psychiatry",
+      "provider": {
+        "@id": "https://embracelives.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Delhi, India"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://embracelives.com/locations/child-psychiatrist-in-delhi",
+        "servicePhone": "+91-9971576800"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "Children, adolescents and adults"
+      }
     }
   ]
 }

@@ -423,6 +423,28 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://embracelives.com/locations/child-psychiatrist-in-gurgaon#service",
+      "name": "Child Psychiatry in Gurgaon",
+      "serviceType": "Child Psychiatry",
+      "provider": {
+        "@id": "https://embracelives.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Gurgaon, Haryana, India"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://embracelives.com/locations/child-psychiatrist-in-gurgaon",
+        "servicePhone": "+91-9971576800"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "Children, adolescents and adults"
+      }
     }
   ]
 }
