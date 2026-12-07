@@ -777,6 +777,16 @@
                   <div data-captcha-widget aria-label="Bot prevention"></div>
                   <noscript>Please enable JavaScript to complete the CAPTCHA and submit this form.</noscript>
 
+                  <div class="form-group">
+                    <label for="dpdp_consent" class="flex items-start gap-3 text-sm text-gray-700 leading-relaxed cursor-pointer">
+                      <input type="checkbox" id="dpdp_consent" name="dpdp_consent" required class="mt-1 h-4 w-4 accent-[#234394] flex-shrink-0 cursor-pointer" />
+                      <span>
+                        I consent to SMD Wellness / eMbrace processing my personal data (and, where applicable, my child’s data as their parent/lawful guardian) to schedule and coordinate this consultation under the DPDP Act, 2023, as described in the
+                        <a href="/privacypolicy" target="_blank" rel="noopener" class="underline text-[#234394] font-semibold">Privacy Policy</a>. *
+                      </span>
+                    </label>
+                  </div>
+
                   <div class="btn-container">
                     <button type="submit" class="submit-btn">Book Appointment</button>
                   </div>

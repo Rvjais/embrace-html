@@ -293,9 +293,9 @@
           '<div class="lm-field"><label for="lm-phone">Mobile number (we send the report on WhatsApp too)</label>' +
             '<input id="lm-phone" name="phone" type="tel" autocomplete="tel" placeholder="10-digit mobile number" value="' + esc(saved.phone || '') + '"></div>' +
         '</div>' +
-        '<label class="lm-consent"><input type="checkbox" name="consent_check">' +
-          '<span>I agree that eMbrace may contact me about my results by email, phone or WhatsApp, ' +
-          'and I have read the <a href="/privacypolicy" target="_blank" rel="noopener">privacy policy</a>.</span></label>' +
+        '<label class="lm-consent"><input type="checkbox" name="consent_check" required>' +
+          '<span>I consent to eMbrace processing my personal data under the DPDP Act, 2023 to send my results and contact me by email, phone or WhatsApp, ' +
+          'and I have read the <a href="/privacypolicy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>' +
         '<div data-captcha-widget aria-label="Bot prevention" style="margin-top:1rem"></div>' +
         '<p class="lm-error" role="alert" hidden></p>' +
         '<button type="submit" class="lm-btn lm-btn--gold lm-btn--wide" style="margin-top:1.15rem">' +
@@ -535,9 +535,9 @@
           '<div class="lm-field"><label for="lm-g-phone">Mobile number</label>' +
             '<input id="lm-g-phone" name="phone" type="tel" autocomplete="tel" placeholder="10-digit mobile number" value="' + esc(saved.phone || '') + '"></div>' +
         '</div>' +
-        '<label class="lm-consent"><input type="checkbox" name="consent_check">' +
-          '<span>I agree that eMbrace may contact me about this guide by email, phone or WhatsApp, ' +
-          'and I have read the <a href="/privacypolicy" target="_blank" rel="noopener">privacy policy</a>.</span></label>' +
+        '<label class="lm-consent"><input type="checkbox" name="consent_check" required>' +
+          '<span>I consent to eMbrace processing my personal data under the DPDP Act, 2023 to send this guide and contact me by email, phone or WhatsApp, ' +
+          'and I have read the <a href="/privacypolicy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>' +
         '<div data-captcha-widget aria-label="Bot prevention" style="margin-top:1rem"></div>' +
         '<p class="lm-error" role="alert" hidden></p>' +
         '<button type="submit" class="lm-btn lm-btn--gold lm-btn--wide" style="margin-top:1.15rem">' +

@@ -364,8 +364,10 @@
               time of visiting, accessing and/or using the Platform and Services.<br /><br />This Policy is published in
               compliance of:<br /><br />(i) Section 43A of the Information Technology Act, 2000<br />(ii) Regulation 4
               of the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal
-              Information) Rules, 2011 (“SPI Rules”)</span
-            >
+              Information) Rules, 2011 (“SPI Rules”)<br />(iii) The Digital Personal Data Protection Act, 2023 (“DPDP
+              Act”) and the Rules framed thereunder.<br /><br />For the purposes of the DPDP Act, 2023, SMD Wellness
+              Private Limited (operating as “eMbrace” / “eMbrace Lives”) acts as the <strong>Data Fiduciary</strong>
+              determining the purpose and means of processing your digital personal data.</span>
           </div>
         </div>
         <div class="mb-8 w-full max-w-4xl flex flex-col items-center">
@@ -573,13 +575,67 @@
           </div>
         </div>
         <div class="mb-8 w-full max-w-4xl flex flex-col items-center">
-          <h2 class="text-3xl font-bold mb-10 text-center">Questions and contact information</h2>
+          <h2 class="text-3xl font-bold mb-10 text-center">Your Rights under the DPDP Act, 2023</h2>
+          <div class="text-sm text-[var(--text-gray)] leading-relaxed mb-15 font-medium text-justify">
+            <span>
+              As a <strong>Data Principal</strong> under India’s Digital Personal Data Protection Act, 2023, you have the
+              following rights with respect to your digital personal data processed by SMD Wellness / eMbrace:<br /><br />
+              <strong>1. Right to Access Information (Section 11):</strong> You may request confirmation of whether we
+              process your personal data, a summary of the personal data being processed, the processing activities
+              undertaken, and the identities of any Data Processors or other Data Fiduciaries with whom your personal
+              data has been shared.<br /><br />
+              <strong>2. Right to Correction, Completion, Updating &amp; Erasure (Section 12):</strong> You may request
+              the correction of inaccurate or misleading personal data, completion of incomplete data, updating of your
+              personal data, and erasure of personal data that is no longer necessary for the purpose for which it was
+              collected (subject to statutory or clinical record-retention requirements under Applicable Law).<br /><br />
+              <strong>3. Right to Withdraw Consent (Section 6(4)):</strong> Where processing is based on your consent,
+              you have the right to withdraw consent at any time with ease comparable to how it was given, by writing to
+              us at <span class="underline"><a href="mailto:info@embracelives.com">info@embracelives.com</a></span>.
+              Withdrawal of consent does not affect the lawfulness of processing carried out prior to such withdrawal.<br /><br />
+              <strong>4. Right of Grievance Redressal (Section 13):</strong> You have the right to have your grievances
+              addressed promptly by our Grievance Officer, and if unresolved, to escalate your complaint to the Data
+              Protection Board of India.<br /><br />
+              <strong>5. Right to Nominate (Section 14):</strong> You have the right to nominate any other individual
+              who shall, in the event of your death or incapacity, exercise your rights under the DPDP Act, 2023 on
+              your behalf.
+            </span>
+          </div>
+        </div>
+        <div class="mb-8 w-full max-w-4xl flex flex-col items-center">
+          <h2 class="text-3xl font-bold mb-10 text-center">Protection of Children’s Data (Under 18 Years)</h2>
+          <div class="text-sm text-[var(--text-gray)] leading-relaxed mb-15 font-medium text-justify">
+            <span>
+              In strict compliance with Section 9 of the Digital Personal Data Protection Act, 2023:<br /><br />
+              &bull; <strong>Verifiable Parental / Guardian Consent:</strong> Because eMbrace provides child and
+              adolescent psychology, neurodevelopmental assessment, and therapy services, we do not knowingly collect or
+              process the personal data of any child (an individual under 18 years of age) without first obtaining
+              verifiable consent from the child’s parent or lawful guardian.<br /><br />
+              &bull; <strong>No Tracking or Detrimental Processing:</strong> We do not undertake tracking, behavioural
+              monitoring, or targeted advertising directed at children, nor do we process children’s personal data in any
+              manner that is likely to cause a detrimental effect on the well-being of a child.<br /><br />
+              &bull; <strong>Parental Rights:</strong> Parents or lawful guardians may review, update, withdraw consent
+              for, or request erasure of their child’s personal data at any time by contacting our Grievance Officer.
+            </span>
+          </div>
+        </div>
+        <div class="mb-8 w-full max-w-4xl flex flex-col items-center">
+          <h2 class="text-3xl font-bold mb-10 text-center">Grievance Officer &amp; Contact Information</h2>
           <div class="text-sm text-[var(--text-gray)] leading-relaxed mb-15 font-medium text-justify">
             <p>
-              If you would like to access, correct, amend or delete any Personal Information and Sensitive personal data
-              or information we have about you, register a complaint, or simply want more information, please e-mail us
-              at <span class="underline"><a href="mailto:info@embracelives.com">info@embracelives.com</a></span> or mail
-              at Shop No. 2, First floor, CSC Sector-C, Pocket-1, Vasant Kunj, Delhi, 110070.
+              In accordance with Section 13 of the Digital Personal Data Protection Act, 2023 and the Information
+              Technology Act, 2000, if you would like to exercise any of your rights (access, correction, erasure,
+              nomination, or withdrawal of consent), or register a privacy grievance, please contact our designated
+              Grievance Officer:<br /><br />
+              <strong>Designation:</strong> Data Protection &amp; Grievance Officer, SMD Wellness Private Limited (eMbrace)<br />
+              <strong>Email:</strong>
+              <span class="underline"><a href="mailto:info@embracelives.com">info@embracelives.com</a></span>
+              (Subject: DPDP Privacy / Grievance Request)<br />
+              <strong>Telephone:</strong> <a href="tel:+919971576800" class="underline">+91 9971576800</a><br />
+              <strong>Address:</strong> C-7, Sector C, Pocket 5, Basement, Grand Vasant Kunj, New Delhi – 110070, India
+              (and Shop No. 2, First Floor, CSC Sector-C, Pocket-1, Vasant Kunj, New Delhi – 110070)<br /><br />
+              We will acknowledge and respond to your request or grievance within the timeframe prescribed under the
+              DPDP Act, 2023. If you are not satisfied with our resolution, you have the right to file a complaint with
+              the <strong>Data Protection Board of India</strong>.
             </p>
           </div>
         </div>

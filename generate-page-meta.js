@@ -65,7 +65,7 @@ const SKIP_PATHS = [/^resources\/guides\//];
  * not assembled. Everything else is derived from the page's own title.
  */
 const HANDWRITTEN = {
-  'index.php': 'Best Child Psychologist in Delhi NCR | eMbrace Lives',
+  'index.php': 'Child Psychologist in Delhi NCR | eMbrace Lives',
   'resources/index.php': 'Free Mental Health Tools & Screeners | eMbrace Delhi',
   'resources/child-milestone-checker.php': 'Free Child Milestone Checker (0-12) | eMbrace Delhi',
   'resources/adhd-autism-screener.php': 'Free ADHD & Autism Screener for Parents | eMbrace Delhi',

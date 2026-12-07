@@ -11,7 +11,7 @@
     <!-- Open Graph -->
     <meta content="website" property="og:type" />
     <meta content="https://embracelives.com/autism/autism-inclusive-education" property="og:url" />
-    <meta content="Autism &amp; Inclusive Education: Policy &amp; Best | eMbrace Lives" property="og:title" />
+    <meta content="Autism &amp; Inclusive Education Policy | eMbrace Lives" property="og:title" />
     <meta content="Explore inclusive education practices for autism. Learn how schools can adapt environments, curricula, and social activities to welcome neurodivergent students." property="og:description" />
     <meta content="https://embracelives.com/og-image.png" property="og:image" />
     <meta content="eMbrace Lives" property="og:site_name" />
@@ -19,12 +19,12 @@
     
     <!-- Twitter Card -->
     <meta content="summary_large_image" name="twitter:card" />
-    <meta content="Autism &amp; Inclusive Education: Policy &amp; Best | eMbrace Lives" name="twitter:title" />
+    <meta content="Autism &amp; Inclusive Education Policy | eMbrace Lives" name="twitter:title" />
     <meta content="Explore inclusive education practices for autism. Learn how schools can adapt environments, curricula, and social activities to welcome neurodivergent students." name="twitter:description" />
     <meta content="https://embracelives.com/og-image.png" name="twitter:image" />
     
     <!-- JSON-LD Structured Data -->
-<title>Autism &amp; Inclusive Education: Policy &amp; Best | eMbrace Lives</title>
+<title>Autism &amp; Inclusive Education Policy | eMbrace Lives</title>
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link href="https://fonts.gstatic.com" rel="preconnect" />
     <link href="/_external/fonts.googleapis.com/css2_4d2f350a.css" rel="stylesheet" />
@@ -365,7 +365,7 @@
       "@type": "MedicalWebPage",
       "@id": "https://embracelives.com/autism/autism-inclusive-education#webpage",
       "url": "https://embracelives.com/autism/autism-inclusive-education",
-      "name": "Autism & Inclusive Education: Policy & Best | eMbrace Lives",
+      "name": "Autism & Inclusive Education Policy | eMbrace Lives",
       "isPartOf": {
         "@id": "https://embracelives.com/#website"
       },
@@ -410,7 +410,7 @@
       "@type": "FAQPage",
       "@id": "https://embracelives.com/autism/autism-inclusive-education#faq",
       "url": "https://embracelives.com/autism/autism-inclusive-education",
-      "name": "Autism & Inclusive Education: Policy & Best | eMbrace Lives — Frequently Asked Questions",
+      "name": "Autism & Inclusive Education Policy | eMbrace Lives — Frequently Asked Questions",
       "isPartOf": {
         "@id": "https://embracelives.com/autism/autism-inclusive-education#webpage"
       },
@@ -2952,6 +2952,102 @@
     </p>
   </div>
 </footer>
+
+<!-- DPDP Act 2023 Cookie & Privacy Notice Banner -->
+<style>
+  .emb-dpdp-banner {
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 9999;
+    max-width: 72rem;
+    margin: 0 auto;
+    background: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid rgba(242, 220, 104, 0.35);
+    border-radius: 1rem;
+    padding: 0.875rem 1.25rem;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.35);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.25rem;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+  }
+  .emb-dpdp-banner[hidden] {
+    display: none;
+  }
+  .emb-dpdp-banner__text {
+    flex: 1 1 20rem;
+    margin: 0;
+  }
+  .emb-dpdp-banner__text a {
+    color: #F2DC68;
+    text-decoration: underline;
+    font-weight: 600;
+  }
+  .emb-dpdp-banner__actions {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    flex-shrink: 0;
+  }
+  .emb-dpdp-banner__btn {
+    background: #F2DC68;
+    color: #0f172a;
+    border: none;
+    border-radius: 9999px;
+    padding: 0.45rem 1rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+  }
+  .emb-dpdp-banner__btn:hover {
+    opacity: 0.9;
+  }
+  .emb-dpdp-banner__link {
+    color: #cbd5e1;
+    text-decoration: underline;
+    font-size: 0.8125rem;
+    padding: 0.25rem 0.5rem;
+  }
+  .emb-dpdp-banner__link:hover {
+    color: #ffffff;
+  }
+</style>
+<div id="emb-dpdp-banner" class="emb-dpdp-banner" role="region" aria-label="DPDP Cookie and Privacy Notice" hidden>
+  <p class="emb-dpdp-banner__text">
+    <strong>Your Privacy (DPDP Act, 2023):</strong> eMbrace uses essential cookies and similar technologies to ensure site functionality and improve your experience. Learn how we protect your personal data and your rights in our
+    <a href="/privacypolicy">Privacy Policy</a>.
+  </p>
+  <div class="emb-dpdp-banner__actions">
+    <a href="/privacypolicy" class="emb-dpdp-banner__link">Privacy Policy</a>
+    <button type="button" id="emb-dpdp-accept" class="emb-dpdp-banner__btn">Accept &amp; Continue</button>
+  </div>
+</div>
+<script>
+  (function () {
+    var KEY = 'emb_dpdp_notice_ack';
+    var banner = document.getElementById('emb-dpdp-banner');
+    var btn = document.getElementById('emb-dpdp-accept');
+    if (!banner || !btn) return;
+    try {
+      if (!localStorage.getItem(KEY)) {
+        banner.hidden = false;
+      }
+      btn.addEventListener('click', function () {
+        try { localStorage.setItem(KEY, '1'); } catch (e) {}
+        banner.hidden = true;
+      });
+    } catch (e) {
+      banner.hidden = false;
+    }
+  })();
+</script>
 
     </div>
     

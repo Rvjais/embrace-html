@@ -11,7 +11,7 @@
     <!-- Open Graph -->
     <meta content="website" property="og:type" />
     <meta content="https://embracelives.com/autism/autism-inclusive-education" property="og:url" />
-    <meta content="Autism &amp; Inclusive Education: Policy &amp; Best | eMbrace Lives" property="og:title" />
+    <meta content="Autism &amp; Inclusive Education Policy | eMbrace Lives" property="og:title" />
     <meta content="Explore inclusive education practices for autism. Learn how schools can adapt environments, curricula, and social activities to welcome neurodivergent students." property="og:description" />
     <meta content="https://embracelives.com/og-image.png" property="og:image" />
     <meta content="eMbrace Lives" property="og:site_name" />
@@ -19,12 +19,12 @@
     
     <!-- Twitter Card -->
     <meta content="summary_large_image" name="twitter:card" />
-    <meta content="Autism &amp; Inclusive Education: Policy &amp; Best | eMbrace Lives" name="twitter:title" />
+    <meta content="Autism &amp; Inclusive Education Policy | eMbrace Lives" name="twitter:title" />
     <meta content="Explore inclusive education practices for autism. Learn how schools can adapt environments, curricula, and social activities to welcome neurodivergent students." name="twitter:description" />
     <meta content="https://embracelives.com/og-image.png" name="twitter:image" />
     
     <!-- JSON-LD Structured Data -->
-<title>Autism &amp; Inclusive Education: Policy &amp; Best | eMbrace Lives</title>
+<title>Autism &amp; Inclusive Education Policy | eMbrace Lives</title>
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link href="https://fonts.gstatic.com" rel="preconnect" />
     <link href="/_external/fonts.googleapis.com/css2_4d2f350a.css" rel="stylesheet" />
@@ -365,7 +365,7 @@
       "@type": "MedicalWebPage",
       "@id": "https://embracelives.com/autism/autism-inclusive-education#webpage",
       "url": "https://embracelives.com/autism/autism-inclusive-education",
-      "name": "Autism & Inclusive Education: Policy & Best | eMbrace Lives",
+      "name": "Autism & Inclusive Education Policy | eMbrace Lives",
       "isPartOf": {
         "@id": "https://embracelives.com/#website"
       },
@@ -410,7 +410,7 @@
       "@type": "FAQPage",
       "@id": "https://embracelives.com/autism/autism-inclusive-education#faq",
       "url": "https://embracelives.com/autism/autism-inclusive-education",
-      "name": "Autism & Inclusive Education: Policy & Best | eMbrace Lives — Frequently Asked Questions",
+      "name": "Autism & Inclusive Education Policy | eMbrace Lives — Frequently Asked Questions",
       "isPartOf": {
         "@id": "https://embracelives.com/autism/autism-inclusive-education#webpage"
       },
