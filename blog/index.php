@@ -14,6 +14,7 @@ require_once __DIR__ . '/../components/publish-gate.php';
  * orders it, so keep it identical to the article:published_time in the article.
  */
 $manualPosts = [
+    ['date'=>'2026-12-18','slug'=>'how-to-deal-with-2-year-old-aggression','tag'=>'Child Development','title'=>'How to Deal with 2 Year Old Aggression? {Easy Tips}','excerpt'=>'Simple, calm, and practical steps to understand toddler hitting, biting, and pushing — and help your child learn safer ways to express big feelings.','image'=>'/assets/blog/how-to-deal-with-2-year-old-aggression.jpg'],
     ['date'=>'2026-09-15','slug'=>'speech-delay-vs-autism','tag'=>'Autism','title'=>'Speech Delay or Autism? How to Tell the Difference Before You Panic','excerpt'=>'Late talking does not automatically mean autism. Learn why gestures, shared attention, understanding and play reveal more than word count alone.'],
     ['date'=>'2026-09-07','slug'=>'adhd-in-girls-diagnosed-later','tag'=>'ADHD','title'=>'ADHD in Girls: Why It Is Diagnosed Years Later Than in Boys','excerpt'=>'She does not have to be hyperactive to have ADHD. Why the brightest, best behaved girls are the ones most likely to be missed, and when to ask for an assessment.'],
     ['date'=>'2026-09-03','slug'=>'early-signs-of-autism-in-toddlers-mchat','tag'=>'Autism','title'=>'Early Signs of Autism in Toddlers: The M-CHAT Checklist Explained','excerpt'=>'Eye contact is one question out of twenty. What the screener your paediatrician uses actually asks, and what a positive score does and does not mean.'],
@@ -417,6 +418,9 @@ usort($posts, static fn(array $a, array $b): int => $b['date'] <=> $a['date']);
             <?php foreach ($posts as $post): ?>
               <?php $postDate = DateTimeImmutable::createFromFormat('!Y-m-d', $post['date'], embrace_publication_timezone()); ?>
               <a class="post-card" href="/blog/<?= htmlspecialchars($post['slug']) ?>">
+                <?php if (!empty($post['image'])): ?>
+                  <img loading="lazy" decoding="async" src="<?= htmlspecialchars($post['image']) ?>" alt="<?= htmlspecialchars(html_entity_decode($post['title'], ENT_QUOTES, 'UTF-8')) ?>" class="w-full h-48 object-cover rounded-xl mb-4" />
+                <?php endif; ?>
                 <span class="post-card__tag"><?= $post['tag'] ?></span>
                 <h3 class="post-card__title"><?= $post['title'] ?></h3>
                 <p class="post-card__excerpt"><?= $post['excerpt'] ?></p>
