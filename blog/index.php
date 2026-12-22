@@ -14,6 +14,7 @@ require_once __DIR__ . '/../components/publish-gate.php';
  * orders it, so keep it identical to the article:published_time in the article.
  */
 $manualPosts = [
+    ['date'=>'2026-12-22','slug'=>'is-autism-a-disease','tag'=>'Autism','title'=>'Is Autism a Disease? {Complete Guide}','excerpt'=>'Learn why autism is a lifelong neurodevelopmental difference, not an illness, what causes it, and how early support helps children thrive.','image'=>'/assets/blog/is-autism-a-disease.jpg'],
     ['date'=>'2026-12-18','slug'=>'how-to-deal-with-2-year-old-aggression','tag'=>'Child Development','title'=>'How to Deal with 2 Year Old Aggression? {Easy Tips}','excerpt'=>'Simple, calm, and practical steps to understand toddler hitting, biting, and pushing — and help your child learn safer ways to express big feelings.','image'=>'/assets/blog/how-to-deal-with-2-year-old-aggression.jpg'],
     ['date'=>'2026-09-15','slug'=>'speech-delay-vs-autism','tag'=>'Autism','title'=>'Speech Delay or Autism? How to Tell the Difference Before You Panic','excerpt'=>'Late talking does not automatically mean autism. Learn why gestures, shared attention, understanding and play reveal more than word count alone.'],
     ['date'=>'2026-09-07','slug'=>'adhd-in-girls-diagnosed-later','tag'=>'ADHD','title'=>'ADHD in Girls: Why It Is Diagnosed Years Later Than in Boys','excerpt'=>'She does not have to be hyperactive to have ADHD. Why the brightest, best behaved girls are the ones most likely to be missed, and when to ask for an assessment.'],

@@ -34,6 +34,8 @@
       .article-content p { color: #475569; line-height: 1.8; margin-bottom: 1.25rem; font-size: 1rem; }
       .article-content a { color: #234394; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
       .article-content a:hover { color: #1a1a2e; }
+      .article-content .cta-card a { color: #ffffff; text-decoration: none; }
+      .article-content .cta-card a:hover { color: #ffffff; }
       .article-content ul { list-style: none; padding-left: 0; margin-bottom: 1.5rem; }
       .article-content ul li { position: relative; padding-left: 1.75rem; margin-bottom: 0.9rem; color: #475569; line-height: 1.7; }
       .article-content ul li::before { content: "\25B8"; position: absolute; left: 0; color: #234394; font-weight: 700; }
